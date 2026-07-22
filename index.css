@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0077ff,#00c6ff);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:#0077ff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+nav{
+    background:#222;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav li{
+    margin:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+section{
+    padding:50px;
+}
+
+h2{
+    color:#0077ff;
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.skill{
+    margin:20px 0;
+}
+
+.bar{
+    width:100%;
+    background:#ddd;
+    height:18px;
+    border-radius:20px;
+}
+
+.bar div{
+    height:18px;
+    border-radius:20px;
+}
+
+.python{
+    width:90%;
+    background:#4CAF50;
+}
+
+.java{
+    width:85%;
+    background:#2196F3;
+}
+
+.c{
+    width:80%;
+    background:#ff9800;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#0077ff;
+    color:white;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
